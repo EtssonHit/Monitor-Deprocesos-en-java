@@ -1,0 +1,12 @@
+*.DS_Store
+/SimuladorDeProcesos/nbproject/private/
+/SimuladorDeProcesos/build/
+/MonitorDeProcesos/nbproject/private/
+/MonitorDeProcesos/build/
+/Prueba de simulador de procesos del sistema/nbproject/private/
+/ProcesoSistema/nbproject/private/
+/ProcesoSistema/build/
+/MonitorProcesos/nbproject/private/
+/MonitorProcesos1/nbproject/private/
+/MonitorProcesos1/build/
+/Proyecto1/nbproject/private/
